@@ -1,0 +1,26 @@
+* Setting whitelist
+** Firefox
+
+To set the whitelist, you need to create a file like [[https://github.com/serv-inc/timelist/blob/master/doc/timewhitelist%40serv-inc.github.com.json][timewhitelist@serv-inc.github.com.json]]. [[https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_manifests#Manifest_location][Install location]] differs by OS:
+
+- For Windows
+
+#+BEGIN_QUOTE
+create a registry key with the following name: [...]
+
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+HKEY_LOCAL_MACHINE\SOFTWARE\Mozilla\ManagedStorage\timewhitelist@serv-inc.github.com
+#+END_QUOTE
+(if this fails, try adding =.json= to the key name)
+#+BEGIN_QUOTE
+[...] The key should have a single default value, which is the path to the manifest.
+
+#+END_QUOTE
+
+- For Linux, try =/usr/lib/mozilla/managed-storage/timewhitelist@serv-inc.github.com.json=
+- For OS X, try =/Library/Application Support/Mozilla/ManagedStorage/timewhitelist@serv-inc.github.com.json=
+
+
+
